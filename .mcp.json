@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "studio": {
+      "command": "python",
+      "args": [
+        "_tools/studio/mcp_server.py"
+      ]
+    },
+    "shorts": {
+      "command": "python",
+      "args": [
+        "_tools/shorts/mcp_server.py"
+      ]
+    }
+  }
+}

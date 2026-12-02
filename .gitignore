@@ -1,0 +1,21 @@
+# Big media: videos and shorts stay local
+videos/
+shorts/
+Why you keep hitting claude usage*/
+*.mp4
+*.mov
+*.mkv
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local secrets
+.env
+*.env
+.claude/settings.local.json
